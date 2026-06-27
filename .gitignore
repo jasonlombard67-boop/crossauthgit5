@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment files (contain secrets — never commit these)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Vercel
+.vercel/
+
+# Prisma
+prisma/migrations/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

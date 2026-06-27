@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "framework": null,
+  "devCommand": "node --version",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/api/auth/:action",             "destination": "/api/auth?action=:action" },
+    { "source": "/api/bot/:action",              "destination": "/api/bot?action=:action"  },
+    { "source": "/api/notifications/:action",    "destination": "/api/notifications?action=:action" },
+    { "source": "/auth/telegram-verify",         "destination": "/api/auth?action=telegram-verify&:query*" }
+  ],
+  "redirects": [
+    { "source": "/", "destination": "/login", "permanent": false }
+  ],
+  "functions": {
+    "api/*.js": { "maxDuration": 30 }
+  }
+}
